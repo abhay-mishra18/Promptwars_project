@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ShieldCheck } from "lucide-react";
 import { logoutAction } from "@/app/actions/auth";
+import { OfferTrustMark } from "@/components/offertrust-mark";
 import type { Profile } from "@/lib/types/database";
 
 export function Navbar({ profile }: { profile: Profile | null }) {
@@ -11,8 +11,8 @@ export function Navbar({ profile }: { profile: Profile | null }) {
           href="/"
           className="flex items-center gap-2 font-semibold tracking-tight text-zinc-900 dark:text-zinc-50"
         >
-          <ShieldCheck className="h-5 w-5 text-emerald-600" aria-hidden="true" />
-          <span>OfferTrust</span>
+          <OfferTrustMark className="h-7 w-7 shrink-0" />
+          <span className="text-lg">OfferTrust</span>
         </Link>
 
         <nav aria-label="Primary navigation" className="flex items-center gap-4 text-sm">
